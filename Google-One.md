@@ -7,5 +7,5 @@ Storage based metrics
 - Standard (200 GB): 23 HKD / month
 - Premium (2 TB): 79 HKD / month
   - Addon: AI Premium 
-    - + 19.9 USD / month
+    - +19.9 USD / month
     - Not available in Hongkong
