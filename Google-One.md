@@ -9,3 +9,4 @@ Storage based metrics
   - Addon: AI Premium 
     - +19.9 USD / month
     - Not available in Hongkong
+    - Includes Gemini and Gemini Advanced
