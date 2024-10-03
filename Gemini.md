@@ -1,5 +1,5 @@
 - [Gemini for GCP](https://github.com/davidkhala/gcp-collections/wiki/Gemini)
-# Gemini for Google Workspace
+
 
 # Gemini as LLM
 Gemini Ultra
@@ -22,9 +22,9 @@ Gemini Nano
 - Smallest
 
 
-# Google AI Gemini API
-ExperimentationPrototypingEase of use | Free tierToken-based pricing
 
 
 # Google One AI
 A value-add service for [Google One Premium plan](https://github.com/davidkhala/google/wiki/Google-One)
+
+# Gemini for Google Workspace
