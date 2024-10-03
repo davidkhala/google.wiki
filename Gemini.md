@@ -2,8 +2,21 @@
 # Gemini for Google Workspace
 
 # Gemini as LLM
-Gemini 1.5 Pro
+Gemini Ultra
+- Largest model 
+- For complex task
+
+Gemini Pro
+- General purpose 
+- Current version 1.5
 - Support 2,000,000-token context window 
+
+Gemini Flash
+- Small
+
+Gemini Nano
+- For on-devide task
+- Smallest
 
 # Google AI Gemini API
 ExperimentationPrototypingEase of use | Free tierToken-based pricing
