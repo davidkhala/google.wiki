@@ -1,6 +1,5 @@
 - [Gemini for GCP](https://github.com/davidkhala/gcp-collections/wiki/Gemini)
 
-
 # Gemini as LLM
 Gemini Ultra
 - Largest model 
@@ -21,7 +20,8 @@ Gemini Nano
   - Talkback: Image recognition and generate description
 - Smallest
 
-
+# Gemini in Google AI Studio
+https://github.com/davidkhala/google/wiki/AI
 
 
 # Google One AI
