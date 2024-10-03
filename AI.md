@@ -1,5 +1,9 @@
 # [Google AI Studio](https://aistudio.google.com/)
 
+## Region
+[available-regions](https://ai.google.dev/gemini-api/docs/available-regions#available_regions)
+- exclude China
+
 ## Pricing
 Free plan
 - 2 RPM (requests per minute)
