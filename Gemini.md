@@ -15,8 +15,12 @@ Gemini Flash
 - Small
 
 Gemini Nano
-- For on-devide task
+- For on-devide task (Android)
+  - GBoard: smart reply tips in Whatsapp or any IM
+  - Pixel Recorder：summarize your recording transcript
+  - Talkback: Image recognition and generate description
 - Smallest
+
 
 # Google AI Gemini API
 ExperimentationPrototypingEase of use | Free tierToken-based pricing
