@@ -1,8 +1,8 @@
 # [Google AI Studio](https://aistudio.google.com/)
-
+SaaS
 ## Region
 [available-regions](https://ai.google.dev/gemini-api/docs/available-regions#available_regions)
-- exclude China
+- exclude China and HKSAR
 
 ## Pricing
 Free plan
