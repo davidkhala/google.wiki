@@ -10,3 +10,4 @@ well suited usecase
 
 ## Colab Enterprise
 - part of GCP Vertex AI
+- similar to GCP Vertex AI Workbench
