@@ -5,6 +5,7 @@
 - [Gemini](https://github.com/davidkhala/google/wiki/Gemini)
 ## private models developed by Google DeepMind
 - PaLM 2: focus on **natural language** understanding and generation (NLG)
+  - legacy of Gemma
 - Codey: focus on code suggestions and debug
 - Imagen
 
