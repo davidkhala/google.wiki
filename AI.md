@@ -15,7 +15,7 @@
 # [Google AI Studio](https://aistudio.google.com/)
 SaaS
 - was named as MakerSuite
-- limited to use Google proprietary models
+- **No Model Garden**: limited to use Google proprietary models
 ## Region
 [available-regions](https://ai.google.dev/gemini-api/docs/available-regions#available_regions)
 - exclude China and HKSAR
