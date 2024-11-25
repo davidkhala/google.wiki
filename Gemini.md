@@ -1,7 +1,9 @@
+Gemini is an integrated solution to AI
+- Not simply a single model. It integrates multiple models
 - [Gemini for GCP](https://github.com/davidkhala/gcp-collections/wiki/Gemini)
 
-# Gemini as LLM
-Gemini is proprietary model, not open source
+# Gemini as proprietary LLM
+
 
 ## Gemini Ultra
 - Largest model 
