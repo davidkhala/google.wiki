@@ -1,3 +1,6 @@
+# Bard: an AI chatbot
+- Is an app, based on PaLM 2 and others
+
 # Models
 - [Gemini](https://github.com/davidkhala/google/wiki/Gemini)
 ## private models developed by Google DeepMind
