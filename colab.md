@@ -8,4 +8,5 @@ well suited usecase
 - data science
 - education
 
-
+## Colab Enterprise
+- part of GCP Vertex AI
