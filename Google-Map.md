@@ -6,4 +6,7 @@
 # APIs
 Geocoding API
 > Convert addresses or Place IDs to latitude/longitude coordinates and vice-versa.
-- not fuzzy descriptions allowed
+- For fuzzy description search, use Places API. 
+
+Places API
+> Get detailed information about 100 million places
