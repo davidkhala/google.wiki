@@ -9,4 +9,4 @@ Geocoding API
 - For fuzzy description search, use Places API. 
 
 Places API
-> Get detailed information about 100 million places
+> Next generation of the Places API with access to more than 200 million places
