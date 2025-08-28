@@ -25,7 +25,10 @@
   - It is not mandatory. minimum requirement is `root_agent` python object can be found in `__init__.py`
 
 
-
+## Tool
+- a specific capability provided to an AI agent, enabling it to perform actions and interact with rest of the world (external systems or data)
+- like oracle in blockchain world
+- Technically, a tool is a Python/ Java function or **another specialized agent**?
 
 
 
