@@ -3,7 +3,7 @@
 [samples](https://github.com/google/adk-samples)
 
 > ADK was designed to make agent development feel more like software development
-- It is not a library? It is a web dev framework
+- It is not a library that you can built-on, re-package, release and then reuse. It is a web dev framework like webpack
 
 
 ## cli `adk`
