@@ -11,14 +11,18 @@
   - Install it globally by `pip install google-adk`
 
 ## cli `adk`
-`adk web`: bootstrap a quickstart website
+`adk web [AGENTS_DIR]`: bootstrap a quickstart website
 
-`adk run`: 
+`adk run [AGENTS_DIR]`: 
 - `adk run <folder-name>` to start interactive chat session
 - you can inject prompts into the agent to start by piping text to the command
   - `"Hello" | adk run <folder-name>`
 
-`adk api_server`: bootstrap a local FastAPI server 
+- `adk api_server [AGENTS_DIR]`: bootstrap a local FastAPI server 
+
+
+- AGENTS_DIR: The directory of agents, where each sub-directory is a single agent, containing at least `__init__.py` and `agent.py` files.
+
 
 
 
