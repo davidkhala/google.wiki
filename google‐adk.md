@@ -21,7 +21,8 @@
 - `adk api_server [AGENTS_DIR]`: bootstrap a local FastAPI server 
 
 
-- AGENTS_DIR: The directory of agents, where each sub-directory is a single agent, containing at least `__init__.py` and `agent.py` files.
+- [AGENTS_DIR]: The directory of agents, where each sub-directory is a single agent, containing at least `__init__.py` and `agent.py` files.
+  - It is not mandatory. minimum requirement is `root_agent` python object can be found in `__init__.py`
 
 
 
