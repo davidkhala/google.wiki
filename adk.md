@@ -26,9 +26,7 @@
 
 
 ## Tool
-- a specific capability provided to an AI agent, enabling it to perform actions and interact with rest of the world (external systems or data)
-  - https://google.github.io/adk-docs/tools/#how-agents-use-tools
-  - like oracle in blockchain world
+- https://google.github.io/adk-docs/tools/#how-agents-use-tools
 - Technically, a tool is a Python/ Java function or **another specialized agent**?
 
 
