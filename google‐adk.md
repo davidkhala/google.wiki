@@ -4,10 +4,10 @@
 
 > ADK was designed to make agent development feel more like software development
 - It is a web dev framework like webpack
-  - It is not a library that you can built-on, re-package, release and then reuse. 
-  - It is somehow to heavy
+  - It is not a library that you can built-on, re-package, release and then reuse. You should not use it as dependency in `pyproject.toml`
+  - It is somehow too heavy
+- It is powered by microsoft pypi `autogen-core` 
 - It offers cli `adk`
-  - You should not use it as dependency in `pyproject.toml`
   - Install it globally by `pip install google-adk`
 
 ## cli `adk`
