@@ -25,6 +25,18 @@
 - [AGENTS_DIR]: The directory of agents, where each sub-directory is a single agent, containing at least `__init__.py` and `agent.py` files.
   - It is not mandatory. minimum requirement is `root_agent` python object can be found in `__init__.py`
 
+## Agent
+
+3 types of Agent
+- [Custom Agents](https://google.github.io/adk-docs/agents/custom-agents/)
+- [LLM Agents](https://google.github.io/adk-docs/agents/llm-agents/)
+- [Workflow Agents](https://google.github.io/adk-docs/agents/workflow-agents/)
+  - SequentialAgent
+  - ParallelAgent
+  - LoopAgent
+
+
+
 
 ## Tool
 - https://google.github.io/adk-docs/tools/#how-agents-use-tools
