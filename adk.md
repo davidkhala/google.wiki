@@ -44,6 +44,8 @@ Limit
   - To use any build-in tool, you need a wrapper agent for each and [compose them](https://google.github.io/adk-docs/tools/built-in-tools/#use-built-in-tools-with-other-tools)
 - Built-in tools cannot be used within a sub-agent.
 
-
+### Third Party Tools
+https://google.github.io/adk-docs/tools/third-party-tools/
+- only support python 
 
 
