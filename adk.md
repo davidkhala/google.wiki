@@ -39,6 +39,11 @@
 - RAG
 - Code Execution
 
+Limit
+- exclusive: For each agent, only one built-in tool is supported. No other tools of any type can be used in the same agent.
+  - To use any build-in tool, you need a wrapper agent for each and [compose them](https://google.github.io/adk-docs/tools/built-in-tools/#use-built-in-tools-with-other-tools)
+- Built-in tools cannot be used within a sub-agent.
+
 
 
 
