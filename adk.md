@@ -28,7 +28,16 @@
 
 ## Tool
 - https://google.github.io/adk-docs/tools/#how-agents-use-tools
-- Technically, a tool is a Python/ Java function or **another specialized agent**?
+
+3 types of tools
+### Function Tools: created by you
+- Functions/Methods: as a Python/Java standard synchronous function
+- Agent-as-Tools: 
+- Long Running Funtion Tools: for asynchronous operations or take significant time to complete.
+### Built-in-Tools
+- [Google Search](https://google.github.io/adk-docs/tools/built-in-tools/#google-search)
+- RAG
+- Code Execution
 
 
 
