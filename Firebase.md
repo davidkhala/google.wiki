@@ -1,1 +1,1 @@
-https://firebase.google.cn/
+[cn](https://firebase.google.cn/)
