@@ -47,3 +47,9 @@ https://github.com/davidkhala/google/wiki/AI
 A value-add service for [Google One Premium plan](https://github.com/davidkhala/google/wiki/Google-One)
 
 # Gemini for Google Workspace
+在 Gmail、Docs、Sheets、Slides、Meet 等 Workspace 应用中使用 Gemini
+
+# Gemini Enterprise
+[portal](business.gemini.google/)
+- SaaS Product: The Gemini Enterprise edition is a turnkey Software-as-a-Service (SaaS) platform. It is designed for business users to interact with AI agents, chats, and connectors directly via the web interface. 
+- It is not designed to be accessed programmatically via an API 
