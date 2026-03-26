@@ -27,3 +27,6 @@ Free plan
 - 32,000 TPM (tokens per minute)
 
 
+# Google.com AI mode
+File upload supported format: `.avif` `.bmp` `.jpeg` `.pdf` `.png` `.webp`
+- `.txt` are not supported. 
