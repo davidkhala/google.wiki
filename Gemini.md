@@ -44,8 +44,9 @@ https://github.com/davidkhala/google/wiki/AI
 
 # Gemini App (web)
 https://gemini.google.com/app
-# Google One AI
+# Gemini Advanced
 A value-add service for [Google One Premium plan](https://github.com/davidkhala/google/wiki/Google-One)
+- aka. Google One AI
 
 # Gemini for Google Workspace
 在 Gmail、Docs、Sheets、Slides、Meet 等 Workspace 应用中使用 Gemini
