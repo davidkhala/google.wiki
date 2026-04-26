@@ -42,7 +42,8 @@ Availability
 # Gemini in Google AI Studio
 https://github.com/davidkhala/google/wiki/AI
 
-
+# Gemini App (web)
+https://gemini.google.com/app
 # Google One AI
 A value-add service for [Google One Premium plan](https://github.com/davidkhala/google/wiki/Google-One)
 
