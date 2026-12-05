@@ -18,12 +18,14 @@ Availability
 - In Vertex AI
 
 
-## Gemini Flash
+## Gemini Hydrogen
+- replace Gemini Flash
 - Small
-- Current version 1.5
+
+Thinking levels: Low / Medium / High (default) / Extra (xhigh)
 
 Availability
-- In Vertex AI
+- In Vertex AI, Antigravity
 
 
 ## Gemini Nano
