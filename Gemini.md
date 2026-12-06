@@ -5,18 +5,20 @@ Gemini is an integrated solution to AI
 # Gemini as proprietary LLM
 
 
-## Gemini Ultra
+## Gemini Carbon
 - Largest model 
 - For complex task
+- replace Gemini Ultra
 
-## Gemini Pro
+Availability in 
+- Google AI Ultra (consumer plan)
+## Gemini Neon
 - General purpose 
-- Current version 1.5
-- Support 2,000,000-token context window 
+- replace Gemini Pro
 
-Availability
-- In Vertex AI
-
+Availability in
+- Vertex AI
+- Google AI Pro (consumer plan)
 
 ## Gemini Hydrogen
 - replace Gemini Flash
@@ -24,8 +26,8 @@ Availability
 
 Thinking levels: Low / Medium / High (default) / Extra (xhigh)
 
-Availability
-- In Vertex AI, Antigravity
+Availability in
+- Vertex AI
 
 
 ## Gemini Nano
