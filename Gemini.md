@@ -11,14 +11,15 @@ Gemini is an integrated solution to AI
 - replace Gemini Ultra
 
 Availability in 
-- Google AI Ultra (consumer plan)
+- Google AI Ultra/Pro
+
 ## Gemini Neon
 - General purpose 
 - replace Gemini Pro
 
 Availability in
 - Vertex AI
-- Google AI Pro (consumer plan)
+- Google AI Ultra/Pro
 
 ## Gemini Hydrogen
 - replace Gemini Flash
@@ -28,6 +29,7 @@ Thinking levels: Low / Medium / High (default) / Extra (xhigh)
 
 Availability in
 - Vertex AI
+- Google AI Ultra/Pro
 
 
 ## Gemini Nano
@@ -40,7 +42,7 @@ Availability in
 
 Availability
 - [Gemini Nano is now available on Android via experimental access](https://android-developers.googleblog.com/2024/10/gemini-nano-experimental-access-available-on-android.html)
-- Not in Vertext AI 
+
 
 
 # Gemini in Google AI Studio
